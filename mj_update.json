@@ -1,0 +1,17 @@
+{
+  "version": "1.0.2",
+  "title": "M&J Energy Terminal v1.0.2 — Refonte Ergonomique & Correctif CDN GitHub",
+  "published_at": "2026-12-04T00:05:32Z",
+  "html_url": "https://github.com/brahimoxe/mj-energy-releases/releases/tag/v1.0.2",
+  "download_url": "https://raw.githubusercontent.com/brahimoxe/mj-energy-releases/main/MJ_Energy_Terminal.exe",
+  "asset_name": "MJ_Energy_Terminal.exe",
+  "size_bytes": 63712365,
+  "sha256": "5a67b7a1c1d47747ab651aeb7e139943d2ceed0a873d19712a6fb30ab3faa108",
+  "notes": [
+    "Barre supérieure compacte sur 1 seule ligne avec navigation rapide jour précédent/suivant (‹ / ›)",
+    "Menu « Outils » unifié (Exports Excel, Import, Sauvegarde SQLite, Auto-Audit ISO 9001, Mode Test)",
+    "Barre latérale groupée avec icônes métier et raccourcis clavier Alt+1 à Alt+7",
+    "Barre « Accès rapide » sur le Tableau de Bord et sous-onglets uniformisés sur 1 ligne",
+    "Correctif CDN GitHub : prise en charge officielle de release-assets.githubusercontent.com"
+  ]
+}
