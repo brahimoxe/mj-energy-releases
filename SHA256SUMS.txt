@@ -1,1 +1,1 @@
-5a67b7a1c1d47747ab651aeb7e139943d2ceed0a873d19712a6fb30ab3faa108  MJ_Energy_Terminal.exe
+8a144ff17fdc1d2396dbca276f6476b34e564c3cb44c1ff8c28ef2f787a599d3  MJ_Energy_Terminal.exe
